@@ -46,9 +46,12 @@ After a couple of hours looking into this, I realize that I will not the level o
 - Set up a new environment and github repos and try it
 - Will we need some sort of sandbox account at Stripe? Install the modules and see what's there.
 
-### Process Note
+### Process Notes
 
 Since the free dev site on Pantheon does not allow multi-dev creation, we have to use a special git push to test changes: `git push --force pantheon kck-modules-for-strip-form:master`.
+
+Set up Pantheon machine token to get terminus working so we can update the db after module installs with `terminus drush kckd7.dev updb`.
+
 
 
 
