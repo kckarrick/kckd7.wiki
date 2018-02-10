@@ -52,6 +52,7 @@ Since the free dev site on Pantheon does not allow multi-dev creation, we have t
 
 Set up Pantheon machine token to get terminus working so we can update the db after module installs with `terminus drush kckd7.dev updb`.
 
+### About Stripe and D7/D8
 
-
+I have gone on the speculation that this exercise include a working model. After looking at setting one up, it's not clear that this isn't practical without expense, namely because Stripe requires https, which the free hosting dev site solution at Pantheon does not provide. Also, I am now thinking that the exercise requires a custom form code, even though there are off-the-shelf solutions. 
 
