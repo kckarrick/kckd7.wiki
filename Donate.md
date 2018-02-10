@@ -36,7 +36,6 @@ Use the free dev hosting available on Pantheon, using a familiar workflow, with 
 
 Seems there are multiple solutions, but it appears that for D8, knowledge of use of Composer is  needed. I found and installed Composer from `https://getcomposer.org`, copied to /usr/local/bin/composer.
 
-I see that I'll need some sort of sandbox account at Stripe.
 
 ## Change of Plan
 
@@ -45,6 +44,7 @@ After a couple of hours looking into this, I realize that I will not the level o
 - There is a Webform Stripe module that may serve as a starting point
 - If that works, any programming required, would be for the extra credit features
 - Set up a new environment and github repos and try it
+- Will we need some sort of sandbox account at Stripe? Install the modules and see what's there.
 
 ### Process Note
 
