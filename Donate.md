@@ -39,10 +39,10 @@ Seems there are multiple solutions, but it appears that for D8, knowledge of use
 
 ## Change of Plan
 
-After a couple of hours looking into this, I realize that I will not the level of expertise on D8/Composer that I would like, in order to present my best solution in the time I have this weekend. If I were on a job where D8 was required, I would gladly make it my mission, but I am knowledgeable with D7 today. With the idea of going with D7, these points are considered:
+After a couple of hours looking into this, I realize that I will not have the level of expertise on D8/Composer that I would like, in order to present my best solution, in the time I have this weekend. If I were on a job where D8 was required, I would gladly make it my mission, but I am knowledgeable with D7 today. With the idea of going with D7, these points are considered:
 
 - There is a Webform Stripe module that may serve as a starting point
-- If that works, any programming required, would be for the extra credit features
+- If that works, most programming required, may be for the extra credit features.
 - Set up a new environment and github repos and try it
 - Will we need some sort of sandbox account at Stripe? Install the modules and see what's there.
 
