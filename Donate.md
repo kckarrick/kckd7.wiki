@@ -55,6 +55,5 @@ Set up Pantheon machine token to get terminus working so we can update the db af
 
 ### Result
 
-Installing the webform stripe module and supporting modules in D7 has resulted in a solution without any coding, even covering the extra credit features. This leads me to wonder about the next step. Simply extracting the code from existing modules is probably not the coding exercise that is expected.
- 
+Installing the webform stripe module and supporting modules in D7 has resulted in a solution without any coding, even covering the extra credit features. This leads me to wonder about the next step. Since the Webform Stripe module is not yet available for D8, porting this to D8 would be a worthy effort.
 
