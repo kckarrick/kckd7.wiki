@@ -46,7 +46,7 @@ After a couple of hours looking into this, I realize that I will not have the le
 - Set up a new environment and github repos and try it
 - Probably need some sort of sandbox account at Stripe
 - Install the modules and see what's there.
-- Webform, Webform Stripe, Strip PHP library, and a few common support modules needed
+- Webform, Webform Stripe, Stripe PHP library, and a few common support modules needed
 
 ### Process Notes
 
