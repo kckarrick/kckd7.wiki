@@ -52,7 +52,8 @@ Since the free dev site on Pantheon does not allow multi-dev creation, we have t
 
 Set up Pantheon machine token to get terminus working so we can update the db after module installs with `terminus drush kckd7.dev updb`.
 
-### About Stripe
+### Result
 
-I have gone on the speculation that this exercise include a working model. After setting everything up, I am doubtful that is the case. I set up a Stripe account for myself, but feel doubtful that is what is expected. Also, I am now thinking now that the exercise requires custom form code, even though there is an off-the-shelf solution. 
+Installing the webform stripe module and supporting modules in D7 has resulted in a solution without any coding. This leads me to wonder about the next step. Simply extracting the code from existing modules probably not the coding exercise that is expected. Hmm..
+ 
 
