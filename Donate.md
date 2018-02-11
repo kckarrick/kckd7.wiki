@@ -10,7 +10,7 @@ Create a donation form on a Drupal 8 site, with the form and related features in
 
 ### Initial Thoughts
 
-The use of github and developing on a simple Drupal 8 installation with a custom module is straight forward. Because I am not familiar with Drupal 8 installations with Composer; however, I am passing on install-with-Composer option for now, in favor of completing the main application task first, and perhaps other optional features. 
+The use of github and developing on a simple Drupal 8 installation with a custom module sounds straight forward. Because I am not familiar with Drupal 8 installations with Composer; however, I am passing on install-with-Composer option for now, in favor of completing the main application task first, and perhaps other optional features. 
 
 Other areas will need research, since my experience for this last couple of years has been with D6 and D7. 
 
@@ -44,7 +44,8 @@ After a couple of hours looking into this, I realize that I will not have the le
 - There is a Webform Stripe module that may serve as a starting point
 - If that works, most programming required, may be for the extra credit features.
 - Set up a new environment and github repos and try it
-- Will we need some sort of sandbox account at Stripe? Install the modules and see what's there.
+- Probably need some sort of sandbox account at Stripe
+- Install the modules and see what's there.
 
 ### Process Notes
 
@@ -54,6 +55,6 @@ Set up Pantheon machine token to get terminus working so we can update the db af
 
 ### Result
 
-Installing the webform stripe module and supporting modules in D7 has resulted in a solution without any coding. This leads me to wonder about the next step. Simply extracting the code from existing modules probably not the coding exercise that is expected. Hmm..
+Installing the webform stripe module and supporting modules in D7 has resulted in a solution without any coding, even covering the extra credit features. This leads me to wonder about the next step. Simply extracting the code from existing modules is probably not the coding exercise that is expected.
  
 
