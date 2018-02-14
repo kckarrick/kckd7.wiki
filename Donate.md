@@ -57,3 +57,11 @@ Set up Pantheon machine token to get terminus working so we can update the db af
 ### Result
 
 Installing the webform stripe module and supporting modules in D7 has resulted in a solution without any coding. This leads me to wonder about the next step. Since the Webform Stripe module is not yet available for D8, porting this to D8 would be a worthy effort. 
+
+## Donate Extend (donate_ex)
+
+Returned a couple of days later to this project and added the `donate_ex` modules which enhances the Stripe Webform implementation with these features:
+
+- Add radio boxes for preset donation amounts, where a selection of `Other` gives the user the option of entering a text value. All handled by jquery.
+- Capture data from successful donation payments, and record in `donate_ex_payments` table.
+- Provide a report for viewing all payments, reverse chronologically. (CSV output at /donate/report/csv)
